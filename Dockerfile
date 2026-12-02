@@ -9,7 +9,7 @@ WORKDIR /home/gradle/src
 RUN gradle clean shadowJar --no-daemon
 
 # Spark/Hadoop (via Pathling) does not start on Java 25: Subject.getSubject is not supported.
-FROM eclipse-temurin:21@sha256:8ad118b146aa92da815b576441acd6b42b38236797ad0b6edc8c200b85bb0734
+FROM eclipse-temurin:21@sha256:c861c938f5ca89b5f2c22ac53d1dc270a1b029bace4fbccb6aa7966d569656d0
 ENV ARTIFACT_NAME=fhir-flattener.jar
 
 WORKDIR /app
